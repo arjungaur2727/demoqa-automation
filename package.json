@@ -1,0 +1,27 @@
+{
+  "name": "demoqa-assignment-javascript",
+  "version": "1.0.0",
+  "description": "DemoQA Book Store UI Automation Assignment - JavaScript Version",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "demoqa",
+    "javascript",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^17.2.3"
+  }
+}

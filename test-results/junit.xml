@@ -1,0 +1,49 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="19.411272999999998">
+<testsuite name="bookstore.spec.js" timestamp="2025-12-31T07:46:46.234Z" hostname="chromium" tests="1" failures="0" skipped="0" time="17.435" errors="0">
+<testcase name="DemoQA Book Store Application - UI Assignment › Complete Book Store Test Flow" classname="bookstore.spec.js" time="17.435">
+<system-out>
+<![CDATA[
+========================================
+Starting DemoQA Book Store Test
+========================================
+
+Step 1: Navigate to DemoQA
+Done - Navigated to https://demoqa.com
+
+Step 2: Navigate to Book Store Application
+Done -  Navigated to Book Store Application
+
+Step 3: Login with user credentials
+Done -  Navigated to login page
+Done -  Logged in with username: Arjun
+
+Step 4: Validate successful login
+Done -  Login validation successful - username and logout button verified
+
+Step 5: Click on Book Store button
+Done -  Navigated to Book Store page
+
+Step 6: Search for book
+Done -  Searched for: "Learning JavaScript Design Patterns"
+
+Step 7: Validate search result
+Done -  Search result validated - book found
+  Title: Learning JavaScript Design Patterns
+  Author: Addy Osmani
+  Publisher: O'Reilly Media
+
+Step 8: Print book details to file
+Done -  Book details written to file: E:\Z_Projects\FinacPlus_QA_Automation\DemoQA-Assignment-Arjun\test-results\book_details.txt
+
+Step 9: Click on logout
+Done -  Successfully logged out
+
+========================================
+Done -  All test steps completed successfully!
+========================================
+
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
